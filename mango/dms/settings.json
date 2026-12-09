@@ -1,7 +1,7 @@
 {
   "currentThemeName": "custom",
   "currentThemeCategory": "registry",
-  "customThemeFile": "/home/kokopi/.config/DankMaterialShell/themes/navarch/theme.json",
+  "customThemeFile": "/home/kokopi/.config/dms/themes/navarch/theme.json",
   "registryThemeVariants": {
     "catppuccin": {
       "dark": {
