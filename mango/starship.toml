@@ -1,7 +1,7 @@
 add_newline = false
 
 format = """
-[╭─$username$hostname$directory$git_branch$git_status](5)
+[╭─$username$hostname$directory$git_branch$git_status$package$golang](5)
 [╰──➤](5) """
 
 [character]
@@ -63,12 +63,21 @@ deleted = "✘${count}"
 
 # Language Environments
 [package]
+disabled = false
 style = "bold fg:#5E5E5E"
+format = " via [$symbol]($style)"
 
 [python]
 style = "bold fg:#5E5E5E"
 symbol = "[](bold yellow) "
+format = " via [$symbol]($style)"
 
 [nodejs]
 style = "bold fg:#5E5E5E"
 symbol = "[⬢](bold green) "
+format = " via [$symbol]($style)"
+
+[golang]
+style = "bold fg:#5E5E5E"
+symbol = "[](bold blue) "
+format = " via [$symbol]($style)"

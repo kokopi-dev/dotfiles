@@ -2,7 +2,7 @@
 # https://github.com/mangowm/mango
 yay -S mangowm-git
 
-sudo pacman -S swaybg wl-clipboard wl-clip-persist cliphist slurp grim satty neovim firefox ghostty fastfetch xdg-desktop-portal-wlr xdg-desktop-portal-gtk libnotify unzip bat rsync exa ripgrep bash-completion jq otf-font-awesome thunar tumbler less fd mpv btop rofi difftastic udiskie gdu
+sudo pacman -S swaybg wl-clipboard wl-clip-persist cliphist slurp grim satty neovim firefox ghostty fastfetch xdg-desktop-portal-wlr xdg-desktop-portal-gtk libnotify unzip bat rsync exa ripgrep bash-completion jq otf-font-awesome luciole less fd mpv btop rofi difftastic udiskie gdu
 
 # sony raw image thumbnail
 yay -S raw-thumbnailer
